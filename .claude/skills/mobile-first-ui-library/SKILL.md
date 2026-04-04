@@ -153,7 +153,8 @@ xl: 20px  → p-5
 ## Resources
 
 For detailed implementation:
-- `resources/web-app-patterns.md` ⭐ — **Patrones para web apps de gestión** (Strata, dashboards, editores). Headers, dropdowns, secciones, streaming, destructivos, guardar. Leer primero para proyectos web.
+- `resources/dashboard-patterns.md` ⭐ — **Dashboards y hubs** (Activity Stream, Project Cards, Search hero, Empty States, Sidebar mínima). Leer primero para cualquier página de inicio/dashboard.
+- `resources/web-app-patterns.md` ⭐ — **Patrones para web apps de gestión** (Headers, dropdowns, secciones, streaming, destructivos, guardar). Leer para cualquier página de detalle/edición.
 - `resources/component-catalog.md` — Cuándo usar cada componente
 - `resources/ios-patterns.md` — Checklist iOS HIG para web apps
 - `resources/navigation-patterns.md` — Tabs, gestos, stack en Next.js
