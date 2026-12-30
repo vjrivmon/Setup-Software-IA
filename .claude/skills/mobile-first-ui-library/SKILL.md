@@ -32,11 +32,23 @@ metadata:
 
 ## Instructions
 
-1. Identificar la plataforma target (iOS PWA, Android, ambos)
-2. Consultar el catálogo de componentes (`resources/component-catalog.md`)
-3. Aplicar patrones iOS específicos (`resources/ios-patterns.md`)
-4. Seguir patrones de navegación (`resources/navigation-patterns.md`)
-5. Implementar con los snippets del playbook (`resources/implementation-playbook.md`)
+1. Identificar la plataforma target (iOS PWA, Android, web app de gestión)
+2. **Para web apps (Strata, FeedbackIA, dashboards):** leer primero `resources/web-app-patterns.md`
+3. Consultar el catálogo de componentes (`resources/component-catalog.md`)
+4. Aplicar patrones iOS específicos (`resources/ios-patterns.md`)
+5. Seguir patrones de navegación (`resources/navigation-patterns.md`)
+6. Implementar con los snippets del playbook (`resources/implementation-playbook.md`)
+
+## Reglas absolutas (aplicar siempre, sin excepción)
+
+- **Headers mobile:** >1 acción secundaria → colapsar en menú ⋮ (`sm:hidden` / `hidden sm:flex`)
+- **Dropdowns:** borde visible + `ChevronDown` que rota 180° + `z-50` en panel
+- **Acciones destructivas:** siempre doble confirmación inline (3 estados en el mismo botón)
+- **Streaming/generación:** tokens visibles en tiempo real con cursor parpadeante, nunca pantalla vacía
+- **Secciones colapsadas:** 0 acciones visibles, solo título + indicador + chevron
+- **Guardar:** feedback visual inmediato (idle → saving → saved 2s → idle)
+- **Sin emojis** en UI de gestión/productividad
+- **Touch targets:** mínimo `py-2.5` (≥44px) en cualquier elemento interactivo
 
 ---
 
@@ -141,6 +153,8 @@ xl: 20px  → p-5
 ## Resources
 
 For detailed implementation:
+- `resources/dashboard-patterns.md` ⭐ — **Dashboards y hubs** (Activity Stream, Project Cards, Search hero, Empty States, Sidebar mínima). Leer primero para cualquier página de inicio/dashboard.
+- `resources/web-app-patterns.md` ⭐ — **Patrones para web apps de gestión** (Headers, dropdowns, secciones, streaming, destructivos, guardar). Leer para cualquier página de detalle/edición.
 - `resources/component-catalog.md` — Cuándo usar cada componente
 - `resources/ios-patterns.md` — Checklist iOS HIG para web apps
 - `resources/navigation-patterns.md` — Tabs, gestos, stack en Next.js
