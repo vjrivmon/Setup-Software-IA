@@ -51,7 +51,7 @@ scope creep.
 | -------- | ---------------- | -------------------- |
 | 1-3      | `/dev:quick`     | Ninguna              |
 | 4-10     | `/dev:feature`   | Ligera (fases)       |
-| 10+      | gurusup-workflow | Completa (plan mode) |
+| 10+      | Plan de trabajo  | Completa (plan mode) |
 
 ### Pre-Commit Validation Gate
 

@@ -28,7 +28,7 @@ over-engineering, scope creep y cambios excesivos.
 Archivos a tocar:
   1-3   → /dev:quick
   4-10  → /dev:feature
-  10+   → gurusup-workflow (explore → plan → implement)
+  10+   → Explorar → planificar → implementar
 ```
 
 ## Pre-Commit Validation Gate
@@ -59,7 +59,6 @@ Ver: `references/scope-contract-guide.md`
 
 ## Integracion con Workflows Existentes
 
-- **GuruSup**: Para tareas complejas (10+ archivos). No se modifica.
 - **Ralph Loop**: Compatible con /dev:feature para ejecucion autonoma.
 - **Post-edit format hook**: Se ejecuta antes del pre-commit gate.
 - **Checkpoint hook**: Se ejecuta despues del pre-commit gate.

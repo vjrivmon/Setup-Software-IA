@@ -30,7 +30,6 @@
 - **clean-code** - Clean Code (pragmatic AI coding standards, no over-engineering)
 - **debug-loop** - Debug Loop (systematic debugging workflow)
 - **disciplined-dev** - Disciplined Dev Workflow (pre-commit validation, scope contracts)
-- **gurusup-workflow** - GuruSup Workflow (Design-First: exploration, planning, Ralph Loop)
 
 ## Design / UX
 

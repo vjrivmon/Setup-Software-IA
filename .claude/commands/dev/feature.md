@@ -87,5 +87,5 @@ El hook pre-commit-validate.sh verificara automaticamente:
 ### Escalado
 
 - Si durante la exploracion descubres que necesitas tocar 10+ archivos: PARA y
-  sugiere usar el workflow gurusup-workflow (explore -> plan -> implement)
+  propón explorar el alcance, planificar y después implementar
 - Si una fase falla repetidamente (3+ veces): PARA y reporta el problema

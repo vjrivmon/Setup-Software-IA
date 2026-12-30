@@ -98,4 +98,4 @@ El hook `pre-commit-validate.sh` lee automaticamente el scope contract y:
 2. Solo UN scope contract activo a la vez
 3. Eliminar DESPUES de commit exitoso
 4. Si la tarea crece: actualizar el scope, no ignorarlo
-5. Si necesitas tocar mas de 10 archivos: escala a gurusup-workflow
+5. Si necesitas tocar mas de 10 archivos: revisa el alcance y prepara un plan

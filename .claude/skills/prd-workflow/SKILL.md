@@ -117,4 +117,3 @@ VisiClaw:
 - El flujo es conversacional (chat-based)
 - Todas las decisiones de producto se consultan
 - Implementación es autónoma tras aprobación del PRD
-- Compatible con gurusup-workflow para implementación
